@@ -37,6 +37,19 @@ Built as a portfolio project by Nadi Aung Lin (Seneca Polytechnic — Computer P
 
 ---
 
+## Sample Output
+
+### Neighbourhood Price Comparison
+![Neighbourhood Comparison](sample_output/charts/02_neighbourhood_comparison.png)
+
+### Feature Correlation Heatmap
+![Correlation Heatmap](sample_output/charts/05_correlation_heatmap.png)
+
+### Investment Dashboard
+![Investment Dashboard](sample_output/charts/06_investment_dashboard.png)
+
+---
+
 ## Project Structure
 
 ```
